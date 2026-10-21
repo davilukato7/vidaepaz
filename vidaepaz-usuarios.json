@@ -1,0 +1,25 @@
+{
+  "usuarios": [
+    {
+      "nome": "David Fragoso",
+      "usuario": "davilukato7",
+      "senha": "457865Sf!",
+      "ativo": true,
+      "autorizacoes": ["estatisticas"]
+    },
+    {
+      "nome": "Pr João Oliveira de Souza",
+      "usuario": "prjoaooliveira",
+      "senha": "457865Joao!",
+      "ativo": true,
+      "autorizacoes": ["estatisticas"]
+    },
+    {
+      "nome": "Edison Lenn",
+      "usuario": "@edisonlenn",
+      "senha": "457865Sf!",
+      "ativo": true,
+      "autorizacoes": ["estatisticas"]
+    }
+  ]
+}
